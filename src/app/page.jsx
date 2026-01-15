@@ -20,7 +20,7 @@ const Reviews = () => {
       setPersonIndex((prev) => prev + 1);
     }
   };
-  console.log("rdom:", swipeButton);
+
   const randomReview = () => {
     let randomPerson = Math.floor(Math.random() * reviewsData.length);
     if (randomPerson === reviewsData.length) {
@@ -28,7 +28,6 @@ const Reviews = () => {
     }
     setPersonIndex(randomPerson);
   };
-  console.log("random:", randomReview);
 
   return (
     <div className="flex items-center justify-center h-screen">
